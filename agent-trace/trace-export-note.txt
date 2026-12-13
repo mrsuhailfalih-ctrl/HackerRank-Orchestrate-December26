@@ -1,0 +1,1 @@
+scored_cases.jsonl contains one generated retrieval/decision trace for every scored request, including the brief, performance, creative-inspection, comparison, citation, and plan steps. The hosted coding-agent conversation itself had no native structured export available, so this file does not claim to be that chat-session transcript.
